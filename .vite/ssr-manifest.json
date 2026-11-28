@@ -1,0 +1,831 @@
+{
+  "\u0000plugin-vue:export-helper": [
+    "/assets/_plugin-vue_export-helper-DlAUqK2U.js"
+  ],
+  "\u0000vite/modulepreload-polyfill.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "\u0000vite/preload-helper.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "index.html": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@fontsource-variable/dm-sans/opsz-italic.css": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@fontsource-variable/dm-sans/opsz.css": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@unhead/vue/dist/client.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@unhead/vue/dist/shared/vue.Cr7xSEtD.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@unhead/vue/dist/shared/vue.N9zWjxoK.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@unhead/vue/node_modules/unhead/dist/client.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@unhead/vue/node_modules/unhead/dist/shared/unhead.B5FWS6X0.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@unhead/vue/node_modules/unhead/dist/shared/unhead.CbpEuj3y.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@unhead/vue/node_modules/unhead/dist/shared/unhead.Ct24BOby.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@unhead/vue/node_modules/unhead/dist/shared/unhead.yem5I2v_.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@vue/reactivity/dist/reactivity.esm-bundler.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@vue/runtime-dom/dist/runtime-dom.esm-bundler.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/@vue/shared/dist/shared.esm-bundler.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/hookable/dist/index.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/vite-ssg/dist/index.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/vite-ssg/dist/shared/vite-ssg.C6pK7rvr.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/vite-ssg/dist/shared/vite-ssg.ETIvV-80.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/vue-router/dist/devtools-EWN81iOl.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "node_modules/vue-router/dist/vue-router.mjs": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/App.vue": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/components/AdsConsent.vue": [
+    "/assets/LandingLayout-CPSZP5B7.js",
+    "/assets/LandingLayout-CJhl8MzI.css"
+  ],
+  "src/components/AdsConsent.vue?vue&type=style&index=0&scoped=3dd0f1f9&lang.css": [
+    "/assets/LandingLayout-CPSZP5B7.js",
+    "/assets/LandingLayout-CJhl8MzI.css"
+  ],
+  "src/components/FeatureCard.vue": [
+    "/assets/Home-Bj0D9jyU.js"
+  ],
+  "src/components/FunnelCTA.vue": [
+    "/assets/FunnelCTA-BmLVIy94.js"
+  ],
+  "src/components/LeadCaptureCTA.vue": [
+    "/assets/LeadCaptureCTA-CkDBCNI5.js"
+  ],
+  "src/components/NavBar.vue": [
+    "/assets/MainLayout-BJcVX_2F.js"
+  ],
+  "src/components/RelatedArticles.vue": [
+    "/assets/FunnelCTA-BmLVIy94.js"
+  ],
+  "src/components/ReportOrderForm.vue": [
+    "/assets/ProzessReport-DMjOhCb7.js",
+    "/assets/ProzessReport-JwA0xwFm.css"
+  ],
+  "src/components/ReportOrderForm.vue?vue&type=style&index=0&scoped=93e41db2&lang.css": [
+    "/assets/ProzessReport-DMjOhCb7.js",
+    "/assets/ProzessReport-JwA0xwFm.css"
+  ],
+  "src/components/SectionHeading.vue": [
+    "/assets/SectionHeading-w5GDNP_f.js"
+  ],
+  "src/components/SiteFooter.vue": [
+    "/assets/MainLayout-BJcVX_2F.js"
+  ],
+  "src/composables/useAdsTracking.js": [
+    "/assets/LandingLayout-CPSZP5B7.js",
+    "/assets/LandingLayout-CJhl8MzI.css"
+  ],
+  "src/composables/useHead.js": [
+    "/assets/useHead-4Fmiq6Fm.js"
+  ],
+  "src/composables/useScrollAnimation.js": [
+    "/assets/useScrollAnimation-CSE7nBIs.js"
+  ],
+  "src/composables/useStructuredData.js": [
+    "/assets/useStructuredData-Cvk_lMPO.js"
+  ],
+  "src/data/altsystemCheck.js": [
+    "/assets/AltsystemCheck-Du-3GGzb.js",
+    "/assets/AltsystemCheck-Bx7AzJJp.css"
+  ],
+  "src/data/articles.js": [
+    "/assets/articles-Blhlfgk9.js"
+  ],
+  "src/data/blogPosts.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/data/indexState.json": [
+    "/assets/articles-Blhlfgk9.js"
+  ],
+  "src/data/navigation.js": [
+    "/assets/MainLayout-BJcVX_2F.js"
+  ],
+  "src/data/products.js": [
+    "/assets/Produkte-CH_QYae_.js"
+  ],
+  "src/layouts/LandingLayout.vue": [
+    "/assets/LandingLayout-CPSZP5B7.js",
+    "/assets/LandingLayout-CJhl8MzI.css"
+  ],
+  "src/layouts/MainLayout.vue": [
+    "/assets/MainLayout-BJcVX_2F.js"
+  ],
+  "src/main.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/About.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/About.vue": [
+    "/assets/About-K5OW4FY_.js"
+  ],
+  "src/pages/Blog.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/Blog.vue": [
+    "/assets/Blog-CGTvwaPW.js"
+  ],
+  "src/pages/BlogArticle.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/BlogArticle.vue": [
+    "/assets/BlogArticle-CnJ5ZLl4.js"
+  ],
+  "src/pages/Datenschutz.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/Datenschutz.vue": [
+    "/assets/Datenschutz-C5A2hTBk.js"
+  ],
+  "src/pages/Digitalbonus.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/Digitalbonus.vue": [
+    "/assets/Digitalbonus-B9YKN6Cr.js"
+  ],
+  "src/pages/FAQ.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/FAQ.vue": [
+    "/assets/FAQ-Z8N61MRJ.js"
+  ],
+  "src/pages/Home.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/Home.vue": [
+    "/assets/Home-Bj0D9jyU.js"
+  ],
+  "src/pages/Impressum.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/Impressum.vue": [
+    "/assets/Impressum-D273ryr2.js"
+  ],
+  "src/pages/Kontakt.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/Kontakt.vue": [
+    "/assets/Kontakt-BUQz4oca.js"
+  ],
+  "src/pages/NotFound.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/NotFound.vue": [
+    "/assets/NotFound-BKx6xr_B.js"
+  ],
+  "src/pages/Produkte.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/Produkte.vue": [
+    "/assets/Produkte-CH_QYae_.js"
+  ],
+  "src/pages/WebsiteRedesign.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/WebsiteRedesign.vue": [
+    "/assets/WebsiteRedesign-BLORagMy.js"
+  ],
+  "src/pages/ai/AltsystemCheck.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/ai/AltsystemCheck.vue": [
+    "/assets/AltsystemCheck-Du-3GGzb.js",
+    "/assets/AltsystemCheck-Bx7AzJJp.css"
+  ],
+  "src/pages/ai/AltsystemCheck.vue?vue&type=style&index=0&scoped=13c0dbca&lang.css": [
+    "/assets/AltsystemCheck-Du-3GGzb.js",
+    "/assets/AltsystemCheck-Bx7AzJJp.css"
+  ],
+  "src/pages/ai/Index.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/ai/Index.vue": [
+    "/assets/Index-M1XSDyD7.js"
+  ],
+  "src/pages/ai/ReadinessCheck.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/ai/ReadinessCheck.vue": [
+    "/assets/ReadinessCheck-ZQEm-ihF.js",
+    "/assets/ReadinessCheck-D-w7lOii.css"
+  ],
+  "src/pages/ai/ReadinessCheck.vue?vue&type=style&index=0&scoped=3eeaedbf&lang.css": [
+    "/assets/ReadinessCheck-ZQEm-ihF.js",
+    "/assets/ReadinessCheck-D-w7lOii.css"
+  ],
+  "src/pages/blog/AltsoftwareMitKiAgentenNeuBauen.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/AltsoftwareMitKiAgentenNeuBauen.vue": [
+    "/assets/AltsoftwareMitKiAgentenNeuBauen-BLFiLla6.js"
+  ],
+  "src/pages/blog/AmazonRechnungenHerunterladen.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/AmazonRechnungenHerunterladen.vue": [
+    "/assets/AmazonRechnungenHerunterladen-C22j2cRH.js"
+  ],
+  "src/pages/blog/CategoryERechnung.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/blog/CategoryKiAutomatisierung.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/blog/CategoryPage.vue": [
+    "/assets/CategoryPage-D0pRqLdU.js"
+  ],
+  "src/pages/blog/ChatGptClaudeGeminiVergleich.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ChatGptClaudeGeminiVergleich.vue": [
+    "/assets/ChatGptClaudeGeminiVergleich-B8WU6qXO.js"
+  ],
+  "src/pages/blog/DigitalisierungMittelstand2026.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/DigitalisierungMittelstand2026.vue": [
+    "/assets/DigitalisierungMittelstand2026-CzH_9Rlo.js"
+  ],
+  "src/pages/blog/EN16931Branchenerweiterungen.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/EN16931Branchenerweiterungen.vue": [
+    "/assets/EN16931Branchenerweiterungen-a9AL1oPC.js"
+  ],
+  "src/pages/blog/ERechnungApi.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungApi.vue": [
+    "/assets/ERechnungApi-DpUWLjmm.js"
+  ],
+  "src/pages/blog/ERechnungArztpraxis.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungArztpraxis.vue": [
+    "/assets/ERechnungArztpraxis-MuTlgFfs.js"
+  ],
+  "src/pages/blog/ERechnungBaugewerbe.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungBaugewerbe.vue": [
+    "/assets/ERechnungBaugewerbe-CaJDQGlu.js"
+  ],
+  "src/pages/blog/ERechnungBehoerden.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungBehoerden.vue": [
+    "/assets/ERechnungBehoerden-BfH4_Mpx.js"
+  ],
+  "src/pages/blog/ERechnungCheckliste2026.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungCheckliste2026.vue": [
+    "/assets/ERechnungCheckliste2026-CKw5LqsC.js"
+  ],
+  "src/pages/blog/ERechnungDatev.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungDatev.vue": [
+    "/assets/ERechnungDatev-klpqB1PK.js"
+  ],
+  "src/pages/blog/ERechnungEinzelhandel.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungEinzelhandel.vue": [
+    "/assets/ERechnungEinzelhandel-r_3Wqu3b.js"
+  ],
+  "src/pages/blog/ERechnungEmpfangenVerarbeiten.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungEmpfangenVerarbeiten.vue": [
+    "/assets/ERechnungEmpfangenVerarbeiten-QO5wTFz2.js"
+  ],
+  "src/pages/blog/ERechnungErstellenAnleitung.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungErstellenAnleitung.vue": [
+    "/assets/ERechnungErstellenAnleitung-nboVQmrV.js"
+  ],
+  "src/pages/blog/ERechnungFehler.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungFehler.vue": [
+    "/assets/ERechnungFehler-BjLVBQsS.js"
+  ],
+  "src/pages/blog/ERechnungFreiberufler.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungFreiberufler.vue": [
+    "/assets/ERechnungFreiberufler-DxTFsbad.js"
+  ],
+  "src/pages/blog/ERechnungGastronomie.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungGastronomie.vue": [
+    "/assets/ERechnungGastronomie-BlbwgajT.js"
+  ],
+  "src/pages/blog/ERechnungHandwerk.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungHandwerk.vue": [
+    "/assets/ERechnungHandwerk-Dwm9Mtps.js"
+  ],
+  "src/pages/blog/ERechnungHausverwaltung.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungHausverwaltung.vue": [
+    "/assets/ERechnungHausverwaltung-C2pqgMGa.js"
+  ],
+  "src/pages/blog/ERechnungKleinunternehmer.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungKleinunternehmer.vue": [
+    "/assets/ERechnungKleinunternehmer-DewGE58J.js"
+  ],
+  "src/pages/blog/ERechnungLexoffice.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungLexoffice.vue": [
+    "/assets/ERechnungLexoffice-CpdS7FHe.js"
+  ],
+  "src/pages/blog/ERechnungSevdesk.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungSevdesk.vue": [
+    "/assets/ERechnungSevdesk-esEb0gq8.js"
+  ],
+  "src/pages/blog/ERechnungSoftwareVergleich2026.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungSoftwareVergleich2026.vue": [
+    "/assets/ERechnungSoftwareVergleich2026-BC-6a6Bu.js",
+    "/assets/ERechnungSoftwareVergleich2026-GhnfGBr5.css"
+  ],
+  "src/pages/blog/ERechnungSoftwareVergleich2026.vue?vue&type=style&index=0&scoped=bfd7a0f1&lang.css": [
+    "/assets/ERechnungSoftwareVergleich2026-BC-6a6Bu.js",
+    "/assets/ERechnungSoftwareVergleich2026-GhnfGBr5.css"
+  ],
+  "src/pages/blog/ERechnungSpeditionLogistik.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungSpeditionLogistik.vue": [
+    "/assets/ERechnungSpeditionLogistik-D2PsUVpa.js"
+  ],
+  "src/pages/blog/ERechnungSteuerberater.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungSteuerberater.vue": [
+    "/assets/ERechnungSteuerberater-vJQbInL-.js"
+  ],
+  "src/pages/blog/ERechnungVereine.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/ERechnungVereine.vue": [
+    "/assets/ERechnungVereine-BqAiZX6K.js"
+  ],
+  "src/pages/blog/EuVidaDirektive2030.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/EuVidaDirektive2030.vue": [
+    "/assets/EuVidaDirektive2030-DodoVz7B.js"
+  ],
+  "src/pages/blog/GmbhMitKiAgentenAutomatisiert.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/GmbhMitKiAgentenAutomatisiert.vue": [
+    "/assets/GmbhMitKiAgentenAutomatisiert-7S467zBr.js"
+  ],
+  "src/pages/blog/KiAgentVsChatbot.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiAgentVsChatbot.vue": [
+    "/assets/KiAgentVsChatbot-leJxqJto.js"
+  ],
+  "src/pages/blog/KiAgentenBetriebMonitoring.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiAgentenBetriebMonitoring.vue": [
+    "/assets/KiAgentenBetriebMonitoring-lU8GnvY_.js"
+  ],
+  "src/pages/blog/KiAgentenBuchhaltung.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiAgentenBuchhaltung.vue": [
+    "/assets/KiAgentenBuchhaltung-BAbIg0p3.js"
+  ],
+  "src/pages/blog/KiAgentenDokumentenverarbeitung.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiAgentenDokumentenverarbeitung.vue": [
+    "/assets/KiAgentenDokumentenverarbeitung-BlTWg_zw.js"
+  ],
+  "src/pages/blog/KiAgentenDsgvoDatenschutz.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiAgentenDsgvoDatenschutz.vue": [
+    "/assets/KiAgentenDsgvoDatenschutz-BO1rtGqn.js"
+  ],
+  "src/pages/blog/KiAgentenFuerUnternehmen.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiAgentenFuerUnternehmen.vue": [
+    "/assets/KiAgentenFuerUnternehmen-CE1z7_o5.js"
+  ],
+  "src/pages/blog/KiAgentenMittelstand30Tage.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiAgentenMittelstand30Tage.vue": [
+    "/assets/KiAgentenMittelstand30Tage-B1iqcTOY.js"
+  ],
+  "src/pages/blog/KiAgentenSicherheit.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiAgentenSicherheit.vue": [
+    "/assets/KiAgentenSicherheit-CyYdZXj1.js"
+  ],
+  "src/pages/blog/KiAutomatisierungKosten.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiAutomatisierungKosten.vue": [
+    "/assets/KiAutomatisierungKosten-DKELshCw.js"
+  ],
+  "src/pages/blog/KiBuchhaltung.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiBuchhaltung.vue": [
+    "/assets/KiBuchhaltung-9UDhv-O6.js"
+  ],
+  "src/pages/blog/KiComplianceDsgvoAiAct.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiComplianceDsgvoAiAct.vue": [
+    "/assets/KiComplianceDsgvoAiAct-CYDxi5cj.js"
+  ],
+  "src/pages/blog/KiFoerdermittel2026.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiFoerdermittel2026.vue": [
+    "/assets/KiFoerdermittel2026-DuGT5Hkg.js"
+  ],
+  "src/pages/blog/KiFuerSteuerberater.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiFuerSteuerberater.vue": [
+    "/assets/KiFuerSteuerberater-Bom8BWOB.js"
+  ],
+  "src/pages/blog/KiImRecruiting.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiImRecruiting.vue": [
+    "/assets/KiImRecruiting-iD6LwWjK.js"
+  ],
+  "src/pages/blog/KiImVertrieb.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiImVertrieb.vue": [
+    "/assets/KiImVertrieb-DjPYW5_H.js"
+  ],
+  "src/pages/blog/KiKundenserviceAgent.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiKundenserviceAgent.vue": [
+    "/assets/KiKundenserviceAgent-DvUA2H6u.js"
+  ],
+  "src/pages/blog/KiProzessautomatisierungPilotRollout.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiProzessautomatisierungPilotRollout.vue": [
+    "/assets/KiProzessautomatisierungPilotRollout-Ci7qsXg3.js"
+  ],
+  "src/pages/blog/KiQualitaetssicherungProduktion.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiQualitaetssicherungProduktion.vue": [
+    "/assets/KiQualitaetssicherungProduktion-3-rAmMzI.js"
+  ],
+  "src/pages/blog/KiRoiBerechnen.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiRoiBerechnen.vue": [
+    "/assets/KiRoiBerechnen-AyUvQM7I.js"
+  ],
+  "src/pages/blog/KiTelefonbotKmu.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiTelefonbotKmu.vue": [
+    "/assets/KiTelefonbotKmu-BhVXE-Qc.js"
+  ],
+  "src/pages/blog/KiVertriebLeadScoring.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/KiVertriebLeadScoring.vue": [
+    "/assets/KiVertriebLeadScoring-DOVDKxoL.js"
+  ],
+  "src/pages/blog/LlmSelbstHostenDsgvo.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/LlmSelbstHostenDsgvo.vue": [
+    "/assets/LlmSelbstHostenDsgvo-D8Hhpdyg.js"
+  ],
+  "src/pages/blog/McpModelContextProtocol.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/McpModelContextProtocol.vue": [
+    "/assets/McpModelContextProtocol-CPMVh-Qn.js"
+  ],
+  "src/pages/blog/PeppolAccessPointWaehlen.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/PeppolAccessPointWaehlen.vue": [
+    "/assets/PeppolAccessPointWaehlen-Bun7M4m3.js"
+  ],
+  "src/pages/blog/PeppolB2bDeutschland2026.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/PeppolB2bDeutschland2026.vue": [
+    "/assets/PeppolB2bDeutschland2026-Dbx9fB4l.js"
+  ],
+  "src/pages/blog/RagFuerUnternehmenswissen.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/RagFuerUnternehmenswissen.vue": [
+    "/assets/RagFuerUnternehmenswissen-D6L9Lz81.js"
+  ],
+  "src/pages/blog/WarumKiAgentenGedaechtnisToolsSkillsBrauchen.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/WarumKiAgentenGedaechtnisToolsSkillsBrauchen.vue": [
+    "/assets/WarumKiAgentenGedaechtnisToolsSkillsBrauchen-BMlJh9KB.js"
+  ],
+  "src/pages/blog/XRechnungBeispiel.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/XRechnungBeispiel.vue": [
+    "/assets/XRechnungBeispiel-CZUJTQlV.js"
+  ],
+  "src/pages/blog/XRechnungImplementieren.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/XRechnungImplementieren.vue": [
+    "/assets/XRechnungImplementieren-9dULUzIr.js"
+  ],
+  "src/pages/blog/XRechnungPflicht2027.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/XRechnungPflicht2027.vue": [
+    "/assets/XRechnungPflicht2027-BaE8l76i.js"
+  ],
+  "src/pages/blog/XRechnungVsZugferd.meta.js": [
+    "/assets/blogPosts-BFCdFwFG.js"
+  ],
+  "src/pages/blog/XRechnungVsZugferd.vue": [
+    "/assets/XRechnungVsZugferd-ClVQ1aee.js"
+  ],
+  "src/pages/einvoice/Index.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/einvoice/Index.vue": [
+    "/assets/Index-ClV5bXeg.js"
+  ],
+  "src/pages/einvoice/PflichtCheck.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/einvoice/PflichtCheck.vue": [
+    "/assets/PflichtCheck-DE-u2-J3.js",
+    "/assets/PflichtCheck-BvLn6Jp4.css"
+  ],
+  "src/pages/einvoice/PflichtCheck.vue?vue&type=style&index=0&scoped=e124b464&lang.css": [
+    "/assets/PflichtCheck-DE-u2-J3.js",
+    "/assets/PflichtCheck-BvLn6Jp4.css"
+  ],
+  "src/pages/lp/ERechnung.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/lp/ERechnung.vue": [
+    "/assets/ERechnung-TL51hhF1.js"
+  ],
+  "src/pages/lp/ERechnung.vue?vue&type=script&setup=true&lang.ts": [
+    "/assets/ERechnung-TL51hhF1.js"
+  ],
+  "src/pages/lp/KiAutomatisierung.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/lp/KiAutomatisierung.vue": [
+    "/assets/KiAutomatisierung-DNRkSPgn.js"
+  ],
+  "src/pages/lp/KiAutomatisierung.vue?vue&type=script&setup=true&lang.ts": [
+    "/assets/KiAutomatisierung-DNRkSPgn.js"
+  ],
+  "src/pages/lp/ProzessReport.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/lp/ProzessReport.vue": [
+    "/assets/ProzessReport-DMjOhCb7.js",
+    "/assets/ProzessReport-JwA0xwFm.css"
+  ],
+  "src/pages/lp/WebsiteRedesign.route.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/pages/lp/WebsiteRedesign.vue": [
+    "/assets/WebsiteRedesign-CtTO5hif.js"
+  ],
+  "src/pages/lp/WebsiteRedesign.vue?vue&type=script&setup=true&lang.ts": [
+    "/assets/WebsiteRedesign-CtTO5hif.js"
+  ],
+  "src/router.js": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ],
+  "src/style.css": [
+    "/assets/dm-sans-latin-ext-opsz-normal-oos9povj.woff2",
+    "/assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2",
+    "/assets/dm-sans-latin-ext-opsz-italic-DNX9AbKj.woff2",
+    "/assets/dm-sans-latin-opsz-italic-C8i6y2Ft.woff2"
+  ]
+}
